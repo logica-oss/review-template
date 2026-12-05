@@ -1,28 +1,28 @@
 {
-  "version": 2,
   "skills": {
     "slopless": {
+      "computedHash": "08ea4e525a49a1307e0625e2e0f803330aa124b9fe0e0f8f1d972659cc72d89e",
+      "skillPath": "skills/slopless/SKILL.md",
       "source": "slopless",
       "sourceType": "node_modules",
-      "skillPath": "skills/slopless/SKILL.md",
-      "version": "0.2.42",
-      "computedHash": "08ea4e525a49a1307e0625e2e0f803330aa124b9fe0e0f8f1d972659cc72d89e"
+      "version": "0.2.42"
     },
     "stop-slop": {
-      "source": "hardikpandya/stop-slop",
       "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
-      "sourceType": "github",
-      "skillPath": "SKILL.md",
       "computedHash": "02a5b429945020ed8a5ed4024d57384258c2596f09ab42c3e7498a8a43ec1c36",
+      "skillPath": "SKILL.md",
+      "source": "hardikpandya/stop-slop",
+      "sourceType": "github",
       "via": "."
     },
     "yomiyasu": {
-      "source": "nanaism/yomiyasu",
       "commit": "3979c750b5e1fe9892bd47bb354f0fb51d534ff2",
-      "sourceType": "github",
-      "skillPath": "skills/yomiyasu/SKILL.md",
       "computedHash": "cbce4c2feb9fe12deea34ed6b9c65c04fc218bff71f4e35b1b6a62a2e80aca1e",
+      "skillPath": "skills/yomiyasu/SKILL.md",
+      "source": "nanaism/yomiyasu",
+      "sourceType": "github",
       "via": "."
     }
-  }
+  },
+  "version": 2
 }

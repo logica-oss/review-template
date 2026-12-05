@@ -32,7 +32,9 @@ articles/images-ebook/02-example/fig1.png   ← 電子版（フルカラー）
 REVIEW_CONFIG_FILE=config-ebook.yml bun run pdf
 ```
 
-`imagedir` 切替時にフォールバックはありません。章画像を使う場合は同じ章ID構成で `articles/images-ebook/` にミラーしてください。
+`imagedir` 切替時に章画像のフォールバックはありません。
+章画像を使う場合は同じ章ID構成で `articles/images-ebook/` にミラーしてください。
+裏表紙のみ例外で、`images-ebook/` に見つからない場合は `images/` からも探索します。
 
 ## 表紙画像
 

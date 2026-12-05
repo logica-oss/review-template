@@ -32,7 +32,9 @@ Example ebook PDF build:
 REVIEW_CONFIG_FILE=config-ebook.yml bun run pdf
 ```
 
-There is no fallback when switching `imagedir`. Mirror chapter images under `articles/images-ebook/` with the same chapter-ID layout.
+There is no fallback for chapter images when switching `imagedir`.
+Mirror chapter images under `articles/images-ebook/` with the same chapter-ID layout.
+The back cover is the exception: if it is missing under `images-ebook/`, `articles/images/` is also searched.
 
 ## Cover images
 

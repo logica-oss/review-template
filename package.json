@@ -50,7 +50,7 @@
     "textlint-rule-preset-ai-words-ja": "1.2.1",
     "textlint-rule-preset-ja-technical-writing": "12.1.0",
     "textlint-rule-prh": "6.1.1",
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   },
   "overrides": {
     "cross-spawn@^7.0.1": "7.1.2",
